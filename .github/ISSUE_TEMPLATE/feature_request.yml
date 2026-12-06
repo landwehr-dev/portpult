@@ -1,0 +1,24 @@
+name: Feature request / Funktionswunsch
+description: An idea for Portpult. / Eine Idee für Portpult.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Please do not include server names, IP addresses or credentials. / Issues sind öffentlich. Bitte keine Servernamen, IP-Adressen oder Zugangsdaten.
+        This is a wish list, not a promise: I name no dates. / Das ist eine Wunschliste, kein Versprechen: Ich nenne keine Termine.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do? / Was möchtest du erreichen?
+      description: Describe the situation, not only the solution. / Beschreibe die Situation, nicht nur die Lösung.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / Dein Vorschlag
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: How do you solve it today? / Wie löst du es heute?
