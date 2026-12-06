@@ -12,7 +12,7 @@ Terminal, Dateiübertragung, Editor und Serverdiagnose in einem Fenster. Du sieh
 [![Sprachen](https://img.shields.io/badge/Oberfl%C3%A4che-DE%20%C2%B7%20EN%20%C2%B7%20FR%20%C2%B7%20ES-informational)](#funktionen)
 [![Telemetrie](https://img.shields.io/badge/Telemetrie-keine-brightgreen)](#datenschutz)
 
-[**Herunterladen**](https://landwehr.dev/portpult/download) · [Website](https://portpult.landwehr.dev) · [Preise](#preise) · [Installation](docs/install.de.md) · [Änderungen](CHANGELOG.md) · [English](README.md)
+[**Herunterladen**](https://landwehr.dev/portpult/download) · [Website](https://portpult.landwehr.dev) · [SSH-Ratgeber](https://portpult.landwehr.dev/ratgeber) · [Preise](#preise) · [Installation](docs/install.de.md) · [Änderungen](CHANGELOG.md) · [English](README.md)
 
 <br>
 
@@ -64,6 +64,19 @@ Terminal, Dateiübertragung, Editor und Serverdiagnose in einem Fenster. Du sieh
 - **Ordnervergleich:** „Gleich“ nach Größe und Änderungszeit ist nur ein Hinweis. Verlässlich ist erst die Prüfsumme einer einzelnen Datei.
 - **Jump-Hosts und Tunnel** brauchen einen SSH-Agenten oder einen Standardschlüssel. Weitergeleitet wird nur lokal, auf `127.0.0.1`.
 - **Nachweis** enthält nur Ereignisse, die Portpult selbst aufgenommen hat (bis zu 200 pro Sitzung). Über Eingaben im Terminal sagt er nichts aus.
+
+## SSH-Ratgeber
+
+Kostenlose Anleitungen für alle, die Server betreuen, mit kopierbaren Befehlen und ihren Grenzen. Die Befehle sind gegen die Handbücher von OpenSSH und rsync geprüft:
+
+- [SSH-Tunnel: `ssh -L`, `-R` und `-D`](https://portpult.landwehr.dev/ratgeber/ssh-tunnel-einrichten)
+- [Jump-Hosts: `ssh -J` und `ProxyJump`](https://portpult.landwehr.dev/ratgeber/ssh-jump-host-proxyjump)
+- [SSH-Schlüssel erzeugen mit ed25519](https://portpult.landwehr.dev/ratgeber/ssh-schluessel-erzeugen)
+- [Die Datei `~/.ssh/config`](https://portpult.landwehr.dev/ratgeber/ssh-config-datei)
+- [Ordner vergleichen mit rsync und Prüfsummen](https://portpult.landwehr.dev/ratgeber/ordner-vergleichen-sftp-rsync)
+- [„REMOTE HOST IDENTIFICATION HAS CHANGED“](https://portpult.landwehr.dev/ratgeber/ssh-hostschluessel-warnung)
+- [SSH-Verbindung klappt nicht: Fehlersuche](https://portpult.landwehr.dev/ratgeber/ssh-verbindung-fehlersuche)
+- [Zugangsdaten für Server sicher aufbewahren](https://portpult.landwehr.dev/ratgeber/zugangsdaten-sicher-aufbewahren)
 
 ## Bilder
 

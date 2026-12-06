@@ -12,7 +12,7 @@ Terminal, file transfer, editor and diagnostics in one window. You see what chan
 [![Languages](https://img.shields.io/badge/UI-DE%20%C2%B7%20EN%20%C2%B7%20FR%20%C2%B7%20ES-informational)](#features)
 [![Telemetry](https://img.shields.io/badge/telemetry-none-brightgreen)](#privacy)
 
-[**Download**](https://landwehr.dev/portpult/download) · [Website](https://portpult.landwehr.dev/en) · [Pricing](#pricing) · [Install](docs/install.md) · [Changelog](CHANGELOG.md) · [Deutsch](README.de.md)
+[**Download**](https://landwehr.dev/portpult/download) · [Website](https://portpult.landwehr.dev/en) · [SSH guides](https://portpult.landwehr.dev/en/guides) · [Pricing](#pricing) · [Install](docs/install.md) · [Changelog](CHANGELOG.md) · [Deutsch](README.de.md)
 
 <br>
 
@@ -64,6 +64,19 @@ Terminal, file transfer, editor and diagnostics in one window. You see what chan
 - **Folder compare:** “equal” by size and modification time is only a hint. Only the checksum of a single file is reliable.
 - **Jump hosts and tunnels** need an SSH agent or a default key. Forwarding is local only, on `127.0.0.1`.
 - **Evidence** contains only events that Portpult recorded itself (up to 200 per session). It says nothing about what was typed into the terminal.
+
+## SSH guides
+
+Free how-tos for people who look after servers, with commands you can copy and their limits. The commands are checked against the OpenSSH and rsync manuals:
+
+- [SSH tunnels: `ssh -L`, `-R` and `-D`](https://portpult.landwehr.dev/en/guides/ssh-tunnel-setup)
+- [Jump hosts: `ssh -J` and `ProxyJump`](https://portpult.landwehr.dev/en/guides/ssh-jump-host-proxyjump)
+- [Generate an SSH key with ed25519](https://portpult.landwehr.dev/en/guides/generate-ssh-key)
+- [The `~/.ssh/config` file](https://portpult.landwehr.dev/en/guides/ssh-config-file)
+- [Compare folders with rsync and checksums](https://portpult.landwehr.dev/en/guides/compare-folders-sftp-rsync)
+- [“REMOTE HOST IDENTIFICATION HAS CHANGED”](https://portpult.landwehr.dev/en/guides/ssh-host-key-changed-warning)
+- [SSH connection fails: troubleshooting](https://portpult.landwehr.dev/en/guides/ssh-connection-troubleshooting)
+- [Store server credentials securely](https://portpult.landwehr.dev/en/guides/store-server-credentials-securely)
 
 ## Screenshots
 
