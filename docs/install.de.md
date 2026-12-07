@@ -1,6 +1,6 @@
 # Portpult installieren (Linux x86_64)
 
-Pakete gibt es **nur** auf der [Download-Seite](https://landwehr.dev/portpult/download). Diese Seite erklärt die Schritte. Weicht ein Befehl hier einmal von der Download-Seite ab, gilt die Download-Seite. Zuletzt geprüft gegen Version **0.1.0**.
+Pakete gibt es **nur** auf der [Download-Seite](https://landwehr.dev/portpult/download). Diese Seite erklärt die Schritte. Weicht ein Befehl hier einmal von der Download-Seite ab, gilt die Download-Seite. Gilt für Version **0.1.2**.
 
 ## Voraussetzungen
 
@@ -13,7 +13,7 @@ Pakete gibt es **nur** auf der [Download-Seite](https://landwehr.dev/portpult/do
 
 Von der Download-Seite in **denselben Ordner**:
 
-- das Paket: `Portpult_0.1.0_amd64.deb` oder `Portpult-0.1.0-1.x86_64.rpm`
+- das Paket: `Portpult_0.1.2_amd64.deb` oder `Portpult-0.1.2-1.x86_64.rpm`
 - `SHA256SUMS`
 - `SHA256SUMS.minisig`
 
@@ -33,7 +33,7 @@ Signatur der Prüfsummenliste prüfen:
 minisign -Vm SHA256SUMS -P RWQ6B3QdOCsNb+itoA3DqCWWtzSEsDSWLzDD3i29Od0y3p9bUWRSQZuA
 ```
 
-Erwartet: `Signature and comment signature verified`, darunter `Portpult 0.1.0`.
+Erwartet: `Signature and comment signature verified`, darunter `Portpult 0.1.2`.
 
 Das Paket gegen die Liste prüfen:
 
@@ -49,13 +49,13 @@ Hinter dem Namen deiner Datei muss `OK` stehen. **Schlägt eine Prüfung fehl, s
 
 ```bash
 # Debian, Ubuntu
-sudo apt install ./Portpult_0.1.0_amd64.deb
+sudo apt install ./Portpult_0.1.2_amd64.deb
 
 # Fedora
-sudo dnf install ./Portpult-0.1.0-1.x86_64.rpm
+sudo dnf install ./Portpult-0.1.2-1.x86_64.rpm
 
 # openSUSE
-sudo zypper install --allow-unsigned-rpm ./Portpult-0.1.0-1.x86_64.rpm
+sudo zypper install --allow-unsigned-rpm ./Portpult-0.1.2-1.x86_64.rpm
 ```
 
 Das `.rpm` trägt keine eigene Paketsignatur. Deshalb ist Schritt 2 wichtig.
