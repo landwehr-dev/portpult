@@ -7,7 +7,7 @@
 **SSH client for Linux with SFTP and server diagnostics.**<br>
 Terminal, file transfer, editor and diagnostics in one window. You see what changed on the server, and production systems stay protected from slips.
 
-[![Version](https://img.shields.io/badge/version-0.1.0-2f81f7)](https://landwehr.dev/portpult/download)
+[![Version](https://img.shields.io/badge/version-0.1.1-2f81f7)](https://landwehr.dev/portpult/download)
 [![Platform](https://img.shields.io/badge/platform-Linux%20x86__64-informational)](docs/install.md)
 [![Languages](https://img.shields.io/badge/UI-DE%20%C2%B7%20EN%20%C2%B7%20FR%20%C2%B7%20ES-informational)](#features)
 [![Telemetry](https://img.shields.io/badge/telemetry-none-brightgreen)](#privacy)
