@@ -99,7 +99,7 @@ Free how-tos for people who look after servers, with commands you can copy and t
 
 ## Install
 
-Portpult 0.1.0 is available for **Linux x86_64** as `.deb` (Debian, Ubuntu) and `.rpm` (Fedora, openSUSE).
+Portpult 0.1.1 is available for **Linux x86_64** as `.deb` (Debian, Ubuntu) and `.rpm` (Fedora, openSUSE).
 
 1. Open the **[download page](https://landwehr.dev/portpult/download)** (in German).
 2. Download the package together with `SHA256SUMS` and `SHA256SUMS.minisig`.

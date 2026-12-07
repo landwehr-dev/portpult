@@ -7,7 +7,7 @@
 **SSH-Client für Linux mit SFTP und Serverdiagnose.**<br>
 Terminal, Dateiübertragung, Editor und Serverdiagnose in einem Fenster. Du siehst, was sich auf dem Server geändert hat, und Produktivsysteme bleiben vor Versehen geschützt.
 
-[![Version](https://img.shields.io/badge/Version-0.1.0-2f81f7)](https://landwehr.dev/portpult/download)
+[![Version](https://img.shields.io/badge/Version-0.1.1-2f81f7)](https://landwehr.dev/portpult/download)
 [![Plattform](https://img.shields.io/badge/Plattform-Linux%20x86__64-informational)](docs/install.de.md)
 [![Sprachen](https://img.shields.io/badge/Oberfl%C3%A4che-DE%20%C2%B7%20EN%20%C2%B7%20FR%20%C2%B7%20ES-informational)](#funktionen)
 [![Telemetrie](https://img.shields.io/badge/Telemetrie-keine-brightgreen)](#datenschutz)
@@ -99,7 +99,7 @@ Kostenlose Anleitungen für alle, die Server betreuen, mit kopierbaren Befehlen 
 
 ## Installation
 
-Portpult 0.1.0 gibt es für **Linux x86_64** als `.deb` (Debian, Ubuntu) und `.rpm` (Fedora, openSUSE).
+Portpult 0.1.1 gibt es für **Linux x86_64** als `.deb` (Debian, Ubuntu) und `.rpm` (Fedora, openSUSE).
 
 1. Die **[Download-Seite](https://landwehr.dev/portpult/download)** öffnen.
 2. Das Paket zusammen mit `SHA256SUMS` und `SHA256SUMS.minisig` herunterladen.
