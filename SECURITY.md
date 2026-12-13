@@ -15,7 +15,7 @@ I will confirm receipt as soon as I can, tell you whether I can reproduce the pr
 
 | Version | Supported |
 |---|---|
-| 0.1.x | yes |
+| 0.2.x | yes |
 
 ## Verify what you install
 

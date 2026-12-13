@@ -7,7 +7,7 @@
 **SSH-Client für Linux mit SFTP und Serverdiagnose.**<br>
 Terminal, Dateiübertragung, Editor und Serverdiagnose in einem Fenster. Du siehst, was sich auf dem Server geändert hat, und Produktivsysteme bleiben vor Versehen geschützt.
 
-[![Version](https://img.shields.io/badge/Version-0.1.2-2f81f7)](https://landwehr.dev/portpult/download)
+[![Version](https://img.shields.io/badge/Version-0.2.0-2f81f7)](https://landwehr.dev/portpult/download)
 [![Plattform](https://img.shields.io/badge/Plattform-Linux%20x86__64-informational)](docs/install.de.md)
 [![Sprachen](https://img.shields.io/badge/Oberfl%C3%A4che-DE%20%C2%B7%20EN%20%C2%B7%20FR%20%C2%B7%20ES-informational)](#funktionen)
 [![Telemetrie](https://img.shields.io/badge/Telemetrie-keine-brightgreen)](#datenschutz)
@@ -56,13 +56,14 @@ Terminal, Dateiübertragung, Editor und Serverdiagnose in einem Fenster. Du sieh
 | **Runbooks** | Abläufe mit Variablen und Bestätigung auf Produktivservern. |
 | **Ordnervergleich** | Lokale und entfernte Ordner nebeneinander vergleichen, bevor du hochlädst oder ersetzt. |
 | **Jump-Hosts und Tunnel** | Verbindungen über Zwischenserver und Port-Forwarding, mit Übersicht der offenen Tunnel. |
-| **Betrieb** *(in Planung)* | Prüfprofile mit Verlauf und Schwellwerten, Serverübersicht und mehrere Hosts nebeneinander. |
+| **Betrieb** | Seit deinem letzten Besuch: Dienste, Ports, Cronjobs, Konfigurationen und SSH-Zugänge vergleichen. Nur lesend, lokal gespeichert. |
 
 ### Was die Pro-Funktionen nicht leisten
 
 - **Nur lesen** sperrt die Dateifunktionen von Portpult. Das Terminal schützt es nicht: Dort kannst du weiterhin jeden Befehl absetzen.
 - **Ordnervergleich:** „Gleich“ nach Größe und Änderungszeit ist nur ein Hinweis. Verlässlich ist erst die Prüfsumme einer einzelnen Datei.
 - **Jump-Hosts und Tunnel** brauchen einen SSH-Agenten oder einen Standardschlüssel. Weitergeleitet wird nur lokal, auf `127.0.0.1`.
+- **Betrieb** liest nur. Ein Unterschied belegt nicht, wer oder was ihn verursacht hat. Dienstzustände brauchen systemd.
 - **Nachweis** enthält nur Ereignisse, die Portpult selbst aufgenommen hat (bis zu 200 pro Sitzung). Über Eingaben im Terminal sagt er nichts aus.
 
 ## SSH-Ratgeber
@@ -82,6 +83,9 @@ Kostenlose Anleitungen für alle, die Server betreuen, mit kopierbaren Befehlen 
 
 <table>
 <tr>
+<td colspan="2" align="center"><img src="assets/screens/operations.png" alt="Betriebsansicht mit zwei neuen und einer geänderten Angabe: Dienst backup.service fehlgeschlagen, neuer Benutzer deploy-neu, neuer Cronjob nachtsicherung." width="640"><br><sub><b>Betrieb.</b> Was sich seit deinem letzten Besuch geändert hat.</sub></td>
+</tr>
+<tr>
 <td width="50%"><img src="assets/screens/vault.png" alt="Tresor mit dem Eintrag „Hosting-Zugang“. Benutzer und Adresse sind sichtbar, das Passwort ist verborgen."><br><sub><b>Tresor.</b> Verschlüsselt mit AES-256-GCM, Schlüssel per Argon2id aus deiner Passphrase, sperrt sich nach fünf Minuten ohne Bedienung.</sub></td>
 <td width="50%"><img src="assets/screens/folder-compare.png" alt="Ordnervergleich mit zwei gleichen Dateien, einer Datei nur lokal und einer Datei nur auf dem Server."><br><sub><b>Ordnervergleich.</b> Gleich, nur lokal, nur auf dem Server.</sub></td>
 </tr>
@@ -91,7 +95,7 @@ Kostenlose Anleitungen für alle, die Server betreuen, mit kopierbaren Befehlen 
 </tr>
 <tr>
 <td><img src="assets/screens/production-guard.png" alt="Profildialog mit eingeschaltetem Schalter „Nur lesen“ und ausgeschaltetem Schalter „Riskante Aktionen bestätigen“." width="260"><br><sub><b>Produktionsschutz.</b> „Nur lesen“ und Bestätigung riskanter Aktionen pro Profil.</sub></td>
-<td><img src="assets/screens/free-and-pro.png" alt="Premium-Reiter der Einstellungen mit der Stufe Pro. Tresor, Installationshelfer, Produktionsschutz, Nachweis und Runbooks sind freigeschaltet, Betrieb ist in Planung." width="380"><br><sub><b>Free und Pro.</b> „Betrieb“ ist noch in Planung.</sub></td>
+<td><img src="assets/screens/free-and-pro.png" alt="Premium-Reiter der Einstellungen mit der Stufe Pro. Alle acht Pro-Funktionen sind freigeschaltet." width="380"><br><sub><b>Free und Pro.</b> Acht Werkzeuge, die auf deinem Rechner laufen.</sub></td>
 </tr>
 </table>
 
@@ -99,7 +103,7 @@ Kostenlose Anleitungen für alle, die Server betreuen, mit kopierbaren Befehlen 
 
 ## Installation
 
-Portpult 0.1.2 gibt es für **Linux x86_64** als `.deb` (Debian, Ubuntu) und `.rpm` (Fedora, openSUSE).
+Portpult 0.2.0 gibt es für **Linux x86_64** als `.deb` (Debian, Ubuntu) und `.rpm` (Fedora, openSUSE).
 
 1. Die **[Download-Seite](https://landwehr.dev/portpult/download)** öffnen.
 2. Das Paket zusammen mit `SHA256SUMS` und `SHA256SUMS.minisig` herunterladen.

@@ -7,7 +7,7 @@
 **SSH client for Linux with SFTP and server diagnostics.**<br>
 Terminal, file transfer, editor and diagnostics in one window. You see what changed on the server, and production systems stay protected from slips.
 
-[![Version](https://img.shields.io/badge/version-0.1.2-2f81f7)](https://landwehr.dev/portpult/download)
+[![Version](https://img.shields.io/badge/version-0.2.0-2f81f7)](https://landwehr.dev/portpult/download)
 [![Platform](https://img.shields.io/badge/platform-Linux%20x86__64-informational)](docs/install.md)
 [![Languages](https://img.shields.io/badge/UI-DE%20%C2%B7%20EN%20%C2%B7%20FR%20%C2%B7%20ES-informational)](#features)
 [![Telemetry](https://img.shields.io/badge/telemetry-none-brightgreen)](#privacy)
@@ -56,13 +56,14 @@ Terminal, file transfer, editor and diagnostics in one window. You see what chan
 | **Runbooks** | Procedures with variables and confirmation on production servers. |
 | **Folder compare** | Compare local and remote folders side by side before you upload or replace anything. |
 | **Jump hosts and tunnels** | Connections through intermediate servers and port forwarding, with an overview of open tunnels. |
-| **Operations** *(planned)* | Check profiles with history and thresholds, a server overview and several hosts side by side. |
+| **Operations** | Since your last visit: compare services, ports, cron jobs, configuration and SSH access. Read-only, stored locally. |
 
 ### What the Pro features do not do
 
 - **Read-only** locks the file functions of Portpult. It does not protect the terminal: you can still run any command there.
 - **Folder compare:** “equal” by size and modification time is only a hint. Only the checksum of a single file is reliable.
 - **Jump hosts and tunnels** need an SSH agent or a default key. Forwarding is local only, on `127.0.0.1`.
+- **Operations** only reads. A difference does not show who or what caused it. Service states need systemd.
 - **Evidence** contains only events that Portpult recorded itself (up to 200 per session). It says nothing about what was typed into the terminal.
 
 ## SSH guides
@@ -82,6 +83,9 @@ Free how-tos for people who look after servers, with commands you can copy and t
 
 <table>
 <tr>
+<td colspan="2" align="center"><img src="assets/screens/operations.png" alt="Operations view (German interface) with two new and one changed item: service backup.service failed, new user deploy-neu, new cron job nachtsicherung." width="640"><br><sub><b>Operations.</b> What changed since your last visit.</sub></td>
+</tr>
+<tr>
 <td width="50%"><img src="assets/screens/vault.png" alt="Vault (German interface) with the entry “Hosting-Zugang”. User and address are visible, the password is hidden."><br><sub><b>Vault.</b> Encrypted with AES-256-GCM, key derived with Argon2id, locks after five minutes without use.</sub></td>
 <td width="50%"><img src="assets/screens/folder-compare.png" alt="Folder comparison (German interface) with two identical files, one file only local and one file only on the server."><br><sub><b>Folder comparison.</b> Same, local only, server only.</sub></td>
 </tr>
@@ -91,7 +95,7 @@ Free how-tos for people who look after servers, with commands you can copy and t
 </tr>
 <tr>
 <td><img src="assets/screens/production-guard.png" alt="Profile dialog (German interface) with the “Nur lesen” (read only) switch on and “Riskante Aktionen bestätigen” (confirm risky actions) off." width="260"><br><sub><b>Production guard.</b> Read-only and risky-action confirmation per profile.</sub></td>
-<td><img src="assets/screens/free-and-pro.png" alt="Premium tab of the settings (German interface) with tier Pro. Vault, install helper, production guard, evidence and runbooks are unlocked, operations is planned." width="380"><br><sub><b>Free and Pro.</b> “Operations” is still planned.</sub></td>
+<td><img src="assets/screens/free-and-pro.png" alt="Premium tab of the settings (German interface) with tier Pro. All eight Pro features are unlocked." width="380"><br><sub><b>Free and Pro.</b> Eight tools that run on your computer.</sub></td>
 </tr>
 </table>
 
@@ -99,7 +103,7 @@ Free how-tos for people who look after servers, with commands you can copy and t
 
 ## Install
 
-Portpult 0.1.2 is available for **Linux x86_64** as `.deb` (Debian, Ubuntu) and `.rpm` (Fedora, openSUSE).
+Portpult 0.2.0 is available for **Linux x86_64** as `.deb` (Debian, Ubuntu) and `.rpm` (Fedora, openSUSE).
 
 1. Open the **[download page](https://landwehr.dev/portpult/download)** (in German).
 2. Download the package together with `SHA256SUMS` and `SHA256SUMS.minisig`.

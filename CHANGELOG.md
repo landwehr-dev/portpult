@@ -2,6 +2,24 @@
 
 All notable changes to Portpult. Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follow [Semantic Versioning](https://semver.org/). Packages are only published on the [download page](https://landwehr.dev/portpult/download).
 
+## [0.2.0] - December 2026
+
+### Added
+- Operations (Pro): read-only snapshot of a server, compared with the state you last saw (services, listening ports, cron jobs, configuration files, users, SSH access). Stored on your computer only, optionally taken on connect.
+- Folder compare: filter, copy and paged view.
+- New start view with profile selection and opening as terminal, files or split.
+
+### Changed
+- Revised interface: icons in the file view, flatter header, server addresses that wrap.
+- Server metrics with icons, usage bars and warnings for memory and disk from 80 and 90 percent.
+- Update check now offers version 0.2.0.
+
+### Fixed
+- Deleting a server profile also deletes its operations history.
+
+### Security
+- Updated `p521` to 0.14.1 (RUSTSEC-2026-0659, RUSTSEC-2026-0662) and replaced the yanked `serde` 1.0.229 with 1.0.230.
+
 ## [0.1.2] - December 2026
 
 ### Security
@@ -35,6 +53,7 @@ First public release, for Linux x86_64 (`.deb`, `.rpm`).
 - Vault, install helper, production guard, evidence (change log and checksum reports), runbooks, folder compare, jump hosts and tunnels.
 - Planned, not part of 0.1.0: operations (check profiles, server overview, several hosts side by side).
 
+[0.2.0]: https://landwehr.dev/portpult/download
 [0.1.2]: https://landwehr.dev/portpult/download
 [0.1.1]: https://landwehr.dev/portpult/download
 [0.1.0]: https://landwehr.dev/portpult/download
