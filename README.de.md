@@ -7,7 +7,7 @@
 **SSH-Client für Linux mit SFTP und Serverdiagnose.**<br>
 Terminal, Dateiübertragung, Editor und Serverdiagnose in einem Fenster. Du siehst, was sich auf dem Server geändert hat, und Produktivsysteme bleiben vor Versehen geschützt.
 
-[![Version](https://img.shields.io/badge/Version-0.2.0-2f81f7)](https://landwehr.dev/portpult/download)
+[![Version](https://img.shields.io/badge/Version-0.3.0-2f81f7)](https://landwehr.dev/portpult/download)
 [![Plattform](https://img.shields.io/badge/Plattform-Linux%20x86__64-informational)](docs/install.de.md)
 [![Sprachen](https://img.shields.io/badge/Oberfl%C3%A4che-DE%20%C2%B7%20EN%20%C2%B7%20FR%20%C2%B7%20ES-informational)](#funktionen)
 [![Telemetrie](https://img.shields.io/badge/Telemetrie-keine-brightgreen)](#datenschutz)
@@ -39,7 +39,7 @@ Terminal, Dateiübertragung, Editor und Serverdiagnose in einem Fenster. Du sieh
 | | |
 |---|---|
 | **Sitzungen und Workbenches** | Mehrere Server gleichzeitig offen, Sitzungen nebeneinander auf einer Arbeitsfläche. |
-| **Dateien per SFTP** | Hoch- und herunterladen, Ordner per Doppelklick öffnen. Bei Konflikten wählst du zwischen Überspringen, Umbenennen und Ersetzen. |
+| **Dateien per SFTP** | Hoch- und herunterladen, Ordner per Doppelklick öffnen. Bei Konflikten wählst du zwischen Überspringen, Umbenennen und Ersetzen. Mehrere Einträge lassen sich auf einmal löschen, nach Rückfrage. |
 | **Editor** | Dateien auf dem Server direkt bearbeiten, ohne Umweg über eine lokale Kopie. |
 | **Serverdiagnose** | Live-Metriken, eine Änderungszeitachse pro Sitzung und eine Verbindungsdiagnose, wenn etwas nicht klappt. |
 | **Schlüssel und Sicherheit** | Passphrasen im Schlüsselbund des Systems, FIDO2-Sticks, eine Schlüsselbibliothek und eine Warnung bei geändertem Hostschlüssel. |
@@ -57,6 +57,7 @@ Terminal, Dateiübertragung, Editor und Serverdiagnose in einem Fenster. Du sieh
 | **Ordnervergleich** | Lokale und entfernte Ordner nebeneinander vergleichen, bevor du hochlädst oder ersetzt. |
 | **Jump-Hosts und Tunnel** | Verbindungen über Zwischenserver und Port-Forwarding, mit Übersicht der offenen Tunnel. |
 | **Betrieb** | Seit deinem letzten Besuch: Dienste, Ports, Cronjobs, Konfigurationen und SSH-Zugänge vergleichen. Nur lesend, lokal gespeichert. |
+| **Wächter** | Teil von Betrieb: Ein Prüfskript auf deinem Server meldet sich über ntfy, auch wenn dein Rechner aus ist. Dateien und Befehle siehst du vor dem Einrichten. Die Zustellung ist nicht garantiert. |
 
 ### Was die Pro-Funktionen nicht leisten
 
@@ -103,7 +104,7 @@ Kostenlose Anleitungen für alle, die Server betreuen, mit kopierbaren Befehlen 
 
 ## Installation
 
-Portpult 0.2.0 gibt es für **Linux x86_64** als `.deb` (Debian, Ubuntu) und `.rpm` (Fedora, openSUSE).
+Portpult 0.3.0 gibt es für **Linux x86_64** als `.deb` (Debian, Ubuntu) und `.rpm` (Fedora, openSUSE).
 
 1. Die **[Download-Seite](https://landwehr.dev/portpult/download)** öffnen.
 2. Das Paket zusammen mit `SHA256SUMS` und `SHA256SUMS.minisig` herunterladen.
@@ -128,6 +129,7 @@ Alle Preise sind Endpreise. Nach § 19 UStG wird keine Umsatzsteuer ausgewiesen.
 ## Datenschutz
 
 - **Keine Telemetrie:** Nutzungsdaten, Servernamen und Schlüssel verlassen deinen Rechner nicht.
+- **Wächter:** Richtest du ihn ein, sendet das Skript auf deinem Server Meldungen an den ntfy-Dienst, den du wählst (voreingestellt: ntfy.sh, nicht von mir betrieben). Wer das Topic kennt, kann sie dort mitlesen.
 - **Update-Suche:** nur, wenn du sie auslöst oder die anfangs ausgeschaltete automatische Suche einschaltest (dann höchstens einmal täglich). Übertragen werden die technisch nötigen Verbindungsdaten, vor allem deine IP-Adresse und die Kennung „Portpult“ mit Versionsnummer, aber keine Geräte-ID, kein Konto und keine Nutzungsdaten.
 - **Anmeldung und Lizenz:** Nur wenn du das Programm mit einem Konto anmeldest, übermittelt es eine zufällig erzeugte Geräte-ID, ein Gerätegeheimnis und die Gerätebezeichnung und prüft die Lizenz danach etwa einmal täglich.
 

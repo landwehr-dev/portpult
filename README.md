@@ -7,7 +7,7 @@
 **SSH client for Linux with SFTP and server diagnostics.**<br>
 Terminal, file transfer, editor and diagnostics in one window. You see what changed on the server, and production systems stay protected from slips.
 
-[![Version](https://img.shields.io/badge/version-0.2.0-2f81f7)](https://landwehr.dev/portpult/download)
+[![Version](https://img.shields.io/badge/version-0.3.0-2f81f7)](https://landwehr.dev/portpult/download)
 [![Platform](https://img.shields.io/badge/platform-Linux%20x86__64-informational)](docs/install.md)
 [![Languages](https://img.shields.io/badge/UI-DE%20%C2%B7%20EN%20%C2%B7%20FR%20%C2%B7%20ES-informational)](#features)
 [![Telemetry](https://img.shields.io/badge/telemetry-none-brightgreen)](#privacy)
@@ -39,7 +39,7 @@ Terminal, file transfer, editor and diagnostics in one window. You see what chan
 | | |
 |---|---|
 | **Sessions and workbenches** | Several servers open at once, sessions side by side on one workspace. |
-| **Files over SFTP** | Upload and download, open folders with a double click. On conflicts you choose between skip, rename and replace. |
+| **Files over SFTP** | Upload and download, open folders with a double click. On conflicts you choose between skip, rename and replace. Delete several items at once, with a confirmation first. |
 | **Editor** | Edit files on the server directly, without a detour through a local copy. |
 | **Server diagnostics** | Live metrics, a change timeline per session and a connection diagnosis for when something does not work. |
 | **Keys and security** | Passphrases in the system keyring, FIDO2 security keys, a key library and a warning when a host key changes. |
@@ -57,6 +57,7 @@ Terminal, file transfer, editor and diagnostics in one window. You see what chan
 | **Folder compare** | Compare local and remote folders side by side before you upload or replace anything. |
 | **Jump hosts and tunnels** | Connections through intermediate servers and port forwarding, with an overview of open tunnels. |
 | **Operations** | Since your last visit: compare services, ports, cron jobs, configuration and SSH access. Read-only, stored locally. |
+| **Watcher** | Part of Operations: a check script on your server sends alerts via ntfy, even when your computer is off. You see files and commands before it is set up. Delivery is not guaranteed. |
 
 ### What the Pro features do not do
 
@@ -103,7 +104,7 @@ Free how-tos for people who look after servers, with commands you can copy and t
 
 ## Install
 
-Portpult 0.2.0 is available for **Linux x86_64** as `.deb` (Debian, Ubuntu) and `.rpm` (Fedora, openSUSE).
+Portpult 0.3.0 is available for **Linux x86_64** as `.deb` (Debian, Ubuntu) and `.rpm` (Fedora, openSUSE).
 
 1. Open the **[download page](https://landwehr.dev/portpult/download)** (in German).
 2. Download the package together with `SHA256SUMS` and `SHA256SUMS.minisig`.
@@ -128,6 +129,7 @@ All prices are final prices. No VAT is charged under Section 19 of the German VA
 ## Privacy
 
 - **No telemetry:** no usage data, server names or keys leave your computer.
+- **Watcher:** if you set it up, the script on your server sends alerts to the ntfy service you choose (preset: ntfy.sh, not run by me). Anyone who knows the topic can read them there.
 - **Update check:** only when you start it, or when you switch on the automatic check (off by default, then at most once a day). It transmits the technically necessary connection data, mainly your IP address and the identifier “Portpult” with the version number. No device ID, no account, no usage data.
 - **Sign-in and license:** only if you sign the program in to an account, it sends a randomly generated device ID, a device secret and the device name, and checks the license about once a day.
 

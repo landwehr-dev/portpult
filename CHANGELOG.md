@@ -2,6 +2,19 @@
 
 All notable changes to Portpult. Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follow [Semantic Versioning](https://semver.org/). Packages are only published on the [download page](https://landwehr.dev/portpult/download).
 
+## [0.3.0] - December 2026
+
+### Added
+- Watcher (Pro, part of Operations): a check script on your server sends alerts via ntfy, even when your computer is off. Files and commands are shown before setup. Delivery is not guaranteed.
+- Delete several files and folders on the server at once. Folders with content need an extra tick; production profiles ask for the server name; read-only profiles block it.
+
+### Changed
+- New design with its own title bar and bundled fonts (Inter, JetBrains Mono).
+- Sign-in and license are now in one place, “Account”. “Premium” only shows the tiers.
+- Removed the announced Sync and Team entries from the interface.
+- Terms of use for Portpult (app), version 19 December 2026, with a section on the Watcher.
+- Update check now offers version 0.3.0.
+
 ## [0.2.0] - December 2026
 
 ### Added
@@ -53,6 +66,7 @@ First public release, for Linux x86_64 (`.deb`, `.rpm`).
 - Vault, install helper, production guard, evidence (change log and checksum reports), runbooks, folder compare, jump hosts and tunnels.
 - Planned, not part of 0.1.0: operations (check profiles, server overview, several hosts side by side).
 
+[0.3.0]: https://landwehr.dev/portpult/download
 [0.2.0]: https://landwehr.dev/portpult/download
 [0.1.2]: https://landwehr.dev/portpult/download
 [0.1.1]: https://landwehr.dev/portpult/download
